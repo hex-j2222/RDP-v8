@@ -409,4 +409,7 @@
 
     <!-- FIX-LIMIT: تنبيه حد سجل الاتصالات -->
     <string name="history_limit_note">يعرض آخر ٥٠ اتصالاً فقط</string>
+    <string name="cd_paste">لصق من الحافظة</string>
+    <string name="cd_disconnect">قطع الاتصال</string>
+    <string name="cd_scroll_to_bottom">التمرير للأسفل</string>
 </resources>
